@@ -1,0 +1,19 @@
+{% extends "index.html" %}
+{% block content %}
+<form method="POST">
+  <div class="mb-3">
+    <label for="exampleInputusername" class="form-label">username</label>
+    <input type="text"  name="username"class="form-control" id="exampleInputusername" aria-describedby="usernameHelp">
+    <!-- <div id="emailHelp" class="form-text"</div> -->
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password"  name="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+{% endblock %}
